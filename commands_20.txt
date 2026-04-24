@@ -1,0 +1,29 @@
+1 mango 10.5
+1 apple 1.1
+1 zebra 26.26
+1 lemon 12.7
+1 grape 7.0
+1 peach 14.4
+1 cherry 3.3
+1 banana 2.2
+1 orange 13.8
+1 melon 11.11
+1 kiwi 9.9
+1 berry 4.4
+1 plum 15.5
+1 fig 6.6
+1 apric 5.5
+1 cacao 8.8
+1 olive 16.6
+1 papaya 17.7
+1 quince 18.8
+1 raisin 19.9
+1 tomato 20.2
+1 uzbek 21.3
+3
+4 banana
+4 unknown
+2 lemon
+2 olive
+3
+4 lemon
